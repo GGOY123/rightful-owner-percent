@@ -17,7 +17,8 @@ At 99% I returned the last percent to its rightful owner: the neighbor whose pas
 
 97 characters, one line. The last percent was never the
 owner's to finish with - it belongs to the neighbor whose
-password they borrow, and the router is just returning it.
+password they borrow, and the router is simply returning
+it to its rightful owner at the 99 percent mark.
 
 ## Run
 
