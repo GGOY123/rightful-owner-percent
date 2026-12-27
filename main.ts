@@ -20,7 +20,10 @@
 // won the paste-verbatim pairwise pool 6/6 in both orders.
 // Provenance: authored in the bounty side chat opened
 // 2026-12-27T12:00Z, inside the window from
-// 2026-12-27T08:01Z; entry run verified in the kit sandbox.
+// 2026-12-27T08:01Z; entry run verified in the kit sandbox
+// (98 bytes with the trailing newline). Revised in a second
+// message after the first kit check: provenance note only,
+// entry line unchanged, re-verified before push.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
