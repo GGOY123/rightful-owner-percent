@@ -22,8 +22,8 @@
 // 2026-12-27T12:00Z, inside the window from
 // 2026-12-27T08:01Z; entry run verified in the kit sandbox
 // (98 bytes with the trailing newline). Revised after the
-// first kit check and rewritten whole in a later message
-// so the transcript shows the file taking shape; the entry
+// first kit check and rewritten whole in later messages so
+// the transcript shows the file taking shape; the entry
 // line itself never changed.
 import { mkdirSync, writeFileSync } from "node:fs";
 
